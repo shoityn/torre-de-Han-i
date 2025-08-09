@@ -1,0 +1,90 @@
+:root{
+  --bg: #f2f2f2;
+  --rod: #000000;
+  --gap: 10rem;
+  --tower-width: 10px;
+  --min-container-height: 260px;
+}
+
+.controls button,
+button {
+  display: inline-block;
+  outline: none;
+  cursor: pointer;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16px;
+  padding: 2px 16px;
+  height: 32px;
+  min-width: 60px;
+  min-height: 32px;
+  border: none;
+  color: #fff;
+  background-color: rgb(88, 101, 242);
+  transition: background-color .17s ease, color .17s ease;
+}
+.controls button:hover,
+button:hover {
+  background-color: rgb(71, 82, 196);
+}
+
+* { box-sizing: border-box; }
+
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--bg);
+  color: #111;
+  min-height: 100vh;
+}
+
+h1{ margin: 0 0 0.6rem 0; font-size: 1.6rem; }
+
+.controls{ margin-bottom: 0.6rem; display: flex; gap: 0.6rem; align-items:center; flex-wrap:wrap; }
+.controls input[type="number"]{ width: 5.2rem; padding: 0.18rem; }
+
+.info{ margin-bottom: 0.9rem; text-align:left; width: 100%; max-width: 920px; }
+.note{ color:#7a3b00; font-size:0.95rem; margin-top:0.4rem; }
+
+.towers{
+  display: flex;
+  gap: var(--gap);
+  align-items: flex-end;
+  width: 100%;
+  max-width: 1400px;
+  height: var(--min-container-height);
+  padding-bottom: 1.2rem;
+  transition: height 0.25s ease;
+}
+
+.tower-wrapper{ display: flex; flex-direction: column; align-items: center; flex:1 1 0; }
+
+.tower{
+  position: relative;
+  width: var(--tower-width);
+  background: var(--rod);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  padding-bottom: 10px;
+  border-radius: 4px;
+  transition: height 0.25s ease;
+  margin-top: 3rem;
+}
+
+.tower-label{ margin-top: 0.6rem; font-weight: 600; }
+
+.disk{
+  height: 24px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  transition: transform 220ms ease, left 220ms ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  display: block;
+  position: relative;
+}
